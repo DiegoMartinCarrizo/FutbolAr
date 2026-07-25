@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "355137041925",
-    "project_id": "futbolar-2b794",
-    "storage_bucket": "futbolar-2b794.firebasestorage.app"
+    "project_number": "1019968262765",
+    "project_id": "futbolar-app",
+    "storage_bucket": "futbolar-app.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:355137041925:android:04d8b53883db93473d4e6c",
+        "mobilesdk_app_id": "1:1019968262765:android:5321b88066feb1e0abe564",
         "android_client_info": {
           "package_name": "com.example.mi_primera_app"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyA7l4kGduDwlLWwomErWwr_neNhWlS1yJU"
+          "current_key": "AIzaSyDchf6heXrLzEMcYaxQDAN2X9wwzwbPHRI"
         }
       ],
       "services": {

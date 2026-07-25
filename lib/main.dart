@@ -1,46 +1,38 @@
-import 'screens/home_screen.dart';
 import 'package:flutter/material.dart';
-import 'package:mi_primera_app/screens/home_screen.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:provider/provider.dart';
 
-void main() {
-  runApp(const FutbolARApp());
+import 'firebase_options.dart';
+import 'providers/match_provider.dart';
+import 'screens/home_screen.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+
+  runApp(const FutbolArApp());
 }
 
-class FutbolARApp extends StatelessWidget {
-  const FutbolARApp({super.key});
+class FutbolArApp extends StatelessWidget {
+  const FutbolArApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'FutbolAR',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        brightness: Brightness.dark,
-        useMaterial3: true,
-      ),
-      home: const HomeScreen(),
-    );
-  }
-}
-
-class InicioPage extends StatelessWidget {
-  const InicioPage({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text("⚽ FutbolAR"),
-        centerTitle: true,
-      ),
-      body: const Center(
-        child: Text(
-          "Bienvenido a FutbolAR",
-          style: TextStyle(
-            fontSize: 28,
-            fontWeight: FontWeight.bold,
+    return ChangeNotifierProvider(
+      create: (_) => MatchProvider(),
+      child: MaterialApp(
+        debugShowCheckedModeBanner: false,
+        title: 'FutbolAR',
+        theme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(
+            seedColor: Colors.green,
           ),
+          useMaterial3: true,
         ),
+        home: const HomeScreen(),
       ),
     );
   }

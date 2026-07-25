@@ -50,20 +50,20 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDf1GHtTcnmHNP_oYnRfxTRpHHIGvV9JHI',
-    appId: '1:355137041925:web:662bb4666d88607a3d4e6c',
-    messagingSenderId: '355137041925',
-    projectId: 'futbolar-2b794',
-    authDomain: 'futbolar-2b794.firebaseapp.com',
-    storageBucket: 'futbolar-2b794.firebasestorage.app',
-    measurementId: 'G-D3T2J8QWZG',
+    apiKey: 'AIzaSyD3fZe8n8tKYupkOopO6CVVklzrvT2rXhs',
+    appId: '1:1019968262765:web:c647d17baa2899c8abe564',
+    messagingSenderId: '1019968262765',
+    projectId: 'futbolar-app',
+    authDomain: 'futbolar-app.firebaseapp.com',
+    storageBucket: 'futbolar-app.firebasestorage.app',
+    measurementId: 'G-EX4BR1N14J',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyA7l4kGduDwlLWwomErWwr_neNhWlS1yJU',
-    appId: '1:355137041925:android:04d8b53883db93473d4e6c',
-    messagingSenderId: '355137041925',
-    projectId: 'futbolar-2b794',
-    storageBucket: 'futbolar-2b794.firebasestorage.app',
+    apiKey: 'AIzaSyDchf6heXrLzEMcYaxQDAN2X9wwzwbPHRI',
+    appId: '1:1019968262765:android:5321b88066feb1e0abe564',
+    messagingSenderId: '1019968262765',
+    projectId: 'futbolar-app',
+    storageBucket: 'futbolar-app.firebasestorage.app',
   );
 }
